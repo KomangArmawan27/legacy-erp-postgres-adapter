@@ -2,12 +2,13 @@ from app.core.config import Settings, build_database_url, settings
 
 
 def test_settings_loaded():
-    assert settings.DB_BACKEND == "postgres"
-    assert settings.DB_SCHEMA_STYLE == "snake"
-    assert settings.DB_PORT == 5432
-    assert settings.ENABLE_WRITES is False
-    assert settings.ENABLE_DELETE is False
-    assert settings.ENABLE_FLOW_TRANSITIONS is False
+    s = Settings(_env_file=None)
+    assert s.DB_BACKEND == "postgres"
+    assert s.DB_SCHEMA_STYLE == "snake"
+    assert s.DB_PORT == 5432
+    assert s.ENABLE_WRITES is False
+    assert s.ENABLE_DELETE is False
+    assert s.ENABLE_FLOW_TRANSITIONS is False
 
 
 def test_build_database_url_postgres():
