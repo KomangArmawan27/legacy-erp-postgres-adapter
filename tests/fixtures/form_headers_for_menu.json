@@ -1,0 +1,66 @@
+[
+  {
+    "hdr_id": 140,
+    "hdr_code": "Browser.Sales.Invoice",
+    "hdr_cap": "Sales Invoice",
+    "hdr_type": "browser",
+    "hdr_level": "All",
+    "dtl_code": "Form.Sales.Invoice"
+  },
+  {
+    "hdr_id": 141,
+    "hdr_code": "Form.Sales.Invoice",
+    "hdr_cap": "Sales Invoice Form",
+    "hdr_type": "detail",
+    "hdr_level": "All",
+    "dtl_code": null
+  },
+  {
+    "hdr_id": 150,
+    "hdr_code": "Form.Sales.Order.Pending",
+    "hdr_cap": "Pending Sales Order",
+    "hdr_type": "detail",
+    "hdr_level": "General",
+    "dtl_code": null
+  },
+  {
+    "hdr_id": 160,
+    "hdr_code": "GridSA.Preset.Inventory.Item.Class",
+    "hdr_cap": "Item Class",
+    "hdr_type": "grid",
+    "hdr_level": "All",
+    "dtl_code": null
+  },
+  {
+    "hdr_id": 170,
+    "hdr_code": "Module.Accounting.General.Ledger",
+    "hdr_cap": "General Ledger Module",
+    "hdr_type": "module",
+    "hdr_level": "Accounting",
+    "dtl_code": null
+  },
+  {
+    "hdr_id": 180,
+    "hdr_code": "Browser.Purchasing.Report",
+    "hdr_cap": "Purchasing Report",
+    "hdr_type": "browser",
+    "hdr_level": "Purchasing",
+    "dtl_code": null
+  },
+  {
+    "hdr_id": 190,
+    "hdr_code": "Browser.Accounting.Management",
+    "hdr_cap": "Management Report",
+    "hdr_type": "browser",
+    "hdr_level": "Accounting Manager",
+    "dtl_code": null
+  },
+  {
+    "hdr_id": 200,
+    "hdr_code": " Browser.Sales.Invoice ",
+    "hdr_cap": "Leading Space Screen",
+    "hdr_type": "browser",
+    "hdr_level": "All",
+    "dtl_code": null
+  }
+]

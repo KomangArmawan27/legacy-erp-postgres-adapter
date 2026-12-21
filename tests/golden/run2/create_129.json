@@ -1,0 +1,66 @@
+{
+  "header": {
+    "doc_id": 226,
+    "doctype_id": 32,
+    "cc_id": 1,
+    "doc_no": "",
+    "doc_extern": "",
+    "doc_date": "2026-03-29",
+    "doc_deldate": null,
+    "doc_term": 0,
+    "docflow_seq": 0,
+    "doc_currency": "IDR",
+    "doc_currate": "1.0000",
+    "cust_id": 1,
+    "sales_id": 1,
+    "doc_saletype": 1,
+    "doc_remark": "[API-TEST] golden create",
+    "doc_total": "840000.0000",
+    "doc_vattype": 1,
+    "doc_vat": "0.0000",
+    "doc_discremark": "",
+    "doc_discfactor": "0.00000000000000000",
+    "doc_discvalue": "0.0000",
+    "doc_grandtotal": "840000.0000",
+    "doc_qty": null,
+    "doc_desc": "SO ",
+    "project_id": null,
+    "valuediscremark": "0.0000",
+    "inputdiscvalue": "0.0000",
+    "ware_id": 1,
+    "doc_user": null,
+    "doc_vatpercent": null,
+    "coba_total": null,
+    "doc_image": "",
+    "doc_image2": "",
+    "proposal_id": 0,
+    "grpDoc": null,
+    "cust_name": null,
+    "doc_id_si": null
+  },
+  "grids": {
+    "132": {
+      "rows": [
+        {
+          "trans_id": 285,
+          "doc_id": 226,
+          "trans_idx": 1,
+          "trans_qty": "10.0000",
+          "trans_price": "55000.0000",
+          "trans_discremark": "",
+          "trans_discvalue": "0.0000",
+          "trans_discpercentage": "0.00000000000000000",
+          "trans_total": "550000.00000000",
+          "order_rcv": "0.0000",
+          "trans_remark": "t1",
+          "trans_datetime": null,
+          "item_id": 1,
+          "item_no": "100001",
+          "item_desc": "LUSH ICE SALTNIC 3% 15ML ",
+          "item_unit": ""
+        }
+      ]
+    }
+  },
+  "schemaVersion": "26966969"
+}

@@ -1,0 +1,14 @@
+.venv/
+.env
+.env.*
+!.env.example
+!.env.mssql.example
+keys/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+dist/
+build/
+*.egg-info/
+migration/

@@ -1,0 +1,392 @@
+{
+  "hdrId": 129,
+  "code": "Form.Sales.Order",
+  "caption": "Sales Order",
+  "schemaVersion": "26966969",
+  "idField": "doc_id",
+  "titleFields": [
+    "doc_no"
+  ],
+  "docHeader": "SO",
+  "canSave": true,
+  "journalView": false,
+  "tabs": [
+    {
+      "name": "General",
+      "fields": [
+        {
+          "name": "doc_id",
+          "caption": "Doc Id",
+          "widget": "text",
+          "type": "number",
+          "dataType": "number",
+          "readonly": true,
+          "hidden": true,
+          "update": true,
+          "inlineWithPrevious": false,
+          "isId": true
+        },
+        {
+          "name": "doc_no",
+          "caption": "SO#",
+          "widget": "text",
+          "type": "text",
+          "dataType": "text",
+          "readonly": true,
+          "hidden": false,
+          "update": true,
+          "inlineWithPrevious": false
+        },
+        {
+          "name": "doc_date",
+          "caption": "SO Date",
+          "widget": "date",
+          "type": "date",
+          "dataType": "date",
+          "readonly": false,
+          "hidden": false,
+          "update": true,
+          "inlineWithPrevious": true
+        },
+        {
+          "name": "",
+          "caption": "",
+          "widget": "label",
+          "type": "text",
+          "dataType": "text",
+          "readonly": false,
+          "hidden": false,
+          "update": false,
+          "inlineWithPrevious": false,
+          "text": "<b>Format date:</b> dd-mm-yyyy"
+        },
+        {
+          "name": "cust_no",
+          "caption": "Cust_no",
+          "widget": "picker",
+          "type": "text",
+          "dataType": "text",
+          "readonly": false,
+          "hidden": false,
+          "update": false,
+          "inlineWithPrevious": false,
+          "pickerCode": "Picker.Sales.Customer",
+          "pickerHdrId": 131
+        },
+        {
+          "name": "cust_name",
+          "caption": "Cust Name",
+          "widget": "text",
+          "type": "text",
+          "dataType": "text",
+          "readonly": true,
+          "hidden": false,
+          "update": true,
+          "inlineWithPrevious": true
+        },
+        {
+          "name": "",
+          "caption": "Sales Item",
+          "widget": "grid",
+          "type": "text",
+          "dataType": "text",
+          "readonly": false,
+          "hidden": false,
+          "update": true,
+          "inlineWithPrevious": false,
+          "gridCode": "Grid.Sales.Order.Detail",
+          "gridHdrId": 132,
+          "saveWithForm": true
+        },
+        {
+          "name": "doc_qty",
+          "caption": "Total Qty",
+          "widget": "formula",
+          "type": "number",
+          "dataType": "number",
+          "readonly": true,
+          "hidden": false,
+          "update": true,
+          "inlineWithPrevious": false,
+          "expression": "docQty"
+        },
+        {
+          "name": "doc_total",
+          "caption": "SubTotal",
+          "widget": "formula",
+          "type": "money",
+          "dataType": "money",
+          "readonly": true,
+          "hidden": false,
+          "update": true,
+          "inlineWithPrevious": false,
+          "expression": "docTotal"
+        },
+        {
+          "name": "doc_remark",
+          "caption": "Remark",
+          "widget": "textarea",
+          "type": "text",
+          "dataType": "text",
+          "readonly": false,
+          "hidden": false,
+          "update": true,
+          "inlineWithPrevious": false
+        },
+        {
+          "name": "docflow_seq",
+          "caption": "Docflow Seq",
+          "widget": "number",
+          "type": "number",
+          "dataType": "number",
+          "readonly": false,
+          "hidden": true,
+          "update": false,
+          "inlineWithPrevious": false
+        },
+        {
+          "name": "doctype_id",
+          "caption": "Doctype Id",
+          "widget": "integer",
+          "type": "integer",
+          "dataType": "integer",
+          "readonly": false,
+          "hidden": true,
+          "update": false,
+          "inlineWithPrevious": false
+        },
+        {
+          "name": "cc_id",
+          "caption": "cc id",
+          "widget": "number",
+          "type": "number",
+          "dataType": "number",
+          "readonly": false,
+          "hidden": true,
+          "update": true,
+          "inlineWithPrevious": false
+        },
+        {
+          "name": "cust_id",
+          "caption": "Cust Id",
+          "widget": "number",
+          "type": "number",
+          "dataType": "number",
+          "readonly": false,
+          "hidden": true,
+          "update": true,
+          "inlineWithPrevious": false
+        }
+      ]
+    }
+  ],
+  "variables": [
+    {
+      "name": "docTotal",
+      "kind": "aggregate",
+      "gridHdrId": 132,
+      "aggregate": "sum",
+      "column": "trans_total"
+    },
+    {
+      "name": "docQty",
+      "kind": "aggregate",
+      "gridHdrId": 132,
+      "aggregate": "sum",
+      "column": "trans_qty"
+    },
+    {
+      "name": "DocID",
+      "kind": "field",
+      "from": "doc_id"
+    },
+    {
+      "name": "CustID",
+      "kind": "field",
+      "from": "cust_id"
+    }
+  ],
+  "grids": {
+    "132": {
+      "hdrId": 132,
+      "code": "Grid.Sales.Order.Detail",
+      "caption": "Sales Item",
+      "rowKey": "trans_id",
+      "parentField": "doc_id",
+      "rowNumberField": "trans_idx",
+      "canAddRemove": true,
+      "saveWithForm": true,
+      "columns": [
+        {
+          "name": "trans_id",
+          "caption": "Trans Id",
+          "widget": "integer",
+          "type": "integer",
+          "hidden": true,
+          "readonly": false,
+          "update": true,
+          "scale": 0,
+          "width": 100
+        },
+        {
+          "name": "doc_id",
+          "caption": "Doc Id",
+          "widget": "integer",
+          "type": "integer",
+          "hidden": true,
+          "readonly": false,
+          "update": true,
+          "scale": 0,
+          "width": 100
+        },
+        {
+          "name": "item_id",
+          "caption": "Item Id",
+          "widget": "integer",
+          "type": "integer",
+          "hidden": true,
+          "readonly": false,
+          "update": true,
+          "scale": 0,
+          "width": 100
+        },
+        {
+          "name": "trans_idx",
+          "caption": "No",
+          "widget": "integer",
+          "type": "integer",
+          "hidden": false,
+          "readonly": true,
+          "update": true,
+          "scale": 0,
+          "width": 100
+        },
+        {
+          "name": "item_no",
+          "caption": "Code",
+          "widget": "picker",
+          "type": "text",
+          "hidden": false,
+          "readonly": false,
+          "update": false,
+          "scale": 0,
+          "width": 100,
+          "pickerCode": "Picker.Inventory.Item.brgJadi",
+          "pickerHdrId": 803
+        },
+        {
+          "name": "item_desc",
+          "caption": "Item Name",
+          "widget": "text",
+          "type": "text",
+          "hidden": false,
+          "readonly": true,
+          "update": false,
+          "scale": 0,
+          "width": 100
+        },
+        {
+          "name": "trans_qty",
+          "caption": "Qty",
+          "widget": "number",
+          "type": "number",
+          "hidden": false,
+          "readonly": false,
+          "update": true,
+          "scale": 2,
+          "width": 100
+        },
+        {
+          "name": "item_unit",
+          "caption": "Unit",
+          "widget": "text",
+          "type": "text",
+          "hidden": false,
+          "readonly": true,
+          "update": false,
+          "scale": 0,
+          "width": 100
+        },
+        {
+          "name": "trans_price",
+          "caption": "Harga",
+          "widget": "number",
+          "type": "number",
+          "hidden": false,
+          "readonly": false,
+          "update": true,
+          "scale": 0,
+          "width": 100
+        },
+        {
+          "name": "trans_discvalue",
+          "caption": "Diskon(Rp)",
+          "widget": "number",
+          "type": "number",
+          "hidden": false,
+          "readonly": false,
+          "update": true,
+          "scale": 0,
+          "width": 100
+        },
+        {
+          "name": "trans_total",
+          "caption": "Total",
+          "widget": "formula",
+          "type": "money",
+          "hidden": false,
+          "readonly": true,
+          "update": false,
+          "scale": 0,
+          "width": 100,
+          "expression": "(trans_qty*trans_price)-trans_discvalue"
+        },
+        {
+          "name": "trans_remark",
+          "caption": "Remark",
+          "widget": "text",
+          "type": "text",
+          "hidden": false,
+          "readonly": false,
+          "update": true,
+          "scale": 0,
+          "width": 100
+        }
+      ],
+      "variables": [
+        {
+          "name": "docTotal",
+          "aggregate": "sum",
+          "column": "trans_total"
+        },
+        {
+          "name": "docQty",
+          "aggregate": "sum",
+          "column": "trans_qty"
+        },
+        {
+          "name": "WareID",
+          "kind": "passed"
+        },
+        {
+          "name": "ProposalID",
+          "kind": "passed"
+        }
+      ]
+    }
+  },
+  "commands": [
+    {
+      "id": 252,
+      "name": "Print SO",
+      "confirm": "Are you sure you want to process this operation?",
+      "order": 2
+    },
+    {
+      "id": 340,
+      "name": "Create PL",
+      "confirm": "Are you sure you want to process this operation?",
+      "order": 4
+    }
+  ]
+}

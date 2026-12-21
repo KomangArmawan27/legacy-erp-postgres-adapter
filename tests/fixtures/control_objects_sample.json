@@ -1,0 +1,167 @@
+[
+  {
+    "object_id": 1,
+    "object_parent": 0,
+    "object_caption": "Sales",
+    "object_command": "",
+    "object_display": "| Sales Module",
+    "object_visible": "All",
+    "object_strid": "B",
+    "object_icon": "../../images/sales.png",
+    "object_shortcut": null
+  },
+  {
+    "object_id": 3,
+    "object_parent": 1,
+    "object_caption": "Sales Order",
+    "object_command": "",
+    "object_display": null,
+    "object_visible": "General",
+    "object_strid": "B01",
+    "object_icon": "",
+    "object_shortcut": "SO"
+  },
+  {
+    "object_id": 4,
+    "object_parent": 3,
+    "object_caption": "Pending Sales Order",
+    "object_command": "Form.Sales.Order.Pending",
+    "object_display": "| Pending SO",
+    "object_visible": "None",
+    "object_strid": "B0101",
+    "object_icon": "",
+    "object_shortcut": "PSO"
+  },
+  {
+    "object_id": 6,
+    "object_parent": 1,
+    "object_caption": "Sales Invoice",
+    "object_command": "Browser.Sales.Invoice",
+    "object_display": "| Sales Invoice",
+    "object_visible": "All,General,Accounting",
+    "object_strid": "B02",
+    "object_icon": "",
+    "object_shortcut": "SI"
+  },
+  {
+    "object_id": 14,
+    "object_parent": 0,
+    "object_caption": "Accounting",
+    "object_command": "",
+    "object_display": "| Accounting",
+    "object_visible": "Accounting,General",
+    "object_strid": "P",
+    "object_icon": "../../images/accounting5.png",
+    "object_shortcut": null
+  },
+  {
+    "object_id": 111,
+    "object_parent": 14,
+    "object_caption": "Reports Folder",
+    "object_command": "",
+    "object_display": null,
+    "object_visible": "All",
+    "object_strid": "P31",
+    "object_icon": "",
+    "object_shortcut": null
+  },
+  {
+    "object_id": 25,
+    "object_parent": 111,
+    "object_caption": "Management Report",
+    "object_command": "Browser.Accounting.Management",
+    "object_display": null,
+    "object_visible": "Accounting",
+    "object_strid": "P3102",
+    "object_icon": "",
+    "object_shortcut": null
+  },
+  {
+    "object_id": 26,
+    "object_parent": 111,
+    "object_caption": "Purchasing Report",
+    "object_command": "Browser.Purchasing.Report",
+    "object_display": null,
+    "object_visible": "Purchasing,Accounting",
+    "object_strid": "P3101",
+    "object_icon": "",
+    "object_shortcut": null
+  },
+  {
+    "object_id": 32,
+    "object_parent": 0,
+    "object_caption": "Purchasing",
+    "object_command": "",
+    "object_display": null,
+    "object_visible": "Purchasing,General",
+    "object_strid": "Q",
+    "object_icon": "../../images/purchasing.png",
+    "object_shortcut": "NULL"
+  },
+  {
+    "object_id": 33,
+    "object_parent": 32,
+    "object_caption": "Supplier Database",
+    "object_command": "GridSA.Preset.Inventory.Item.Class",
+    "object_display": null,
+    "object_visible": "All",
+    "object_strid": "Q01",
+    "object_icon": "",
+    "object_shortcut": null
+  },
+  {
+    "object_id": 40,
+    "object_parent": 999,
+    "object_caption": "Orphan Node",
+    "object_command": "Browser.Orphan",
+    "object_display": null,
+    "object_visible": "All",
+    "object_strid": "Z01",
+    "object_icon": "",
+    "object_shortcut": null
+  },
+  {
+    "object_id": 51,
+    "object_parent": 1,
+    "object_caption": "-",
+    "object_command": "",
+    "object_display": null,
+    "object_visible": "All",
+    "object_strid": "B015",
+    "object_icon": "",
+    "object_shortcut": null
+  },
+  {
+    "object_id": 60,
+    "object_parent": 1,
+    "object_caption": "Module Test",
+    "object_command": "Module.Accounting.General.Ledger",
+    "object_display": null,
+    "object_visible": "General",
+    "object_strid": "B03",
+    "object_icon": "",
+    "object_shortcut": null
+  },
+  {
+    "object_id": 70,
+    "object_parent": 1,
+    "object_caption": "Unknown Test",
+    "object_command": "Browser.Unknown.Screen",
+    "object_display": null,
+    "object_visible": "General",
+    "object_strid": "B11",
+    "object_icon": "",
+    "object_shortcut": null
+  },
+  {
+    "object_id": 80,
+    "object_parent": 80,
+    "object_caption": "Cycle Test",
+    "object_command": "",
+    "object_display": null,
+    "object_visible": "All",
+    "object_strid": "C01",
+    "object_icon": "",
+    "object_shortcut": null
+  }
+]

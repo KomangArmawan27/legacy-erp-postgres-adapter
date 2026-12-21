@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "doc_id": 225,
+      "doc_no": "",
+      "doc_extern": "",
+      "doc_date": "2026-03-29",
+      "doc_deldate": null,
+      "docflow_seq": 0,
+      "cust_id": 1,
+      "doc_remark": "[API-TEST] create with grid",
+      "doc_qty": null,
+      "doc_total": "840000.0000",
+      "doc_discremark": "",
+      "doc_discfactor": "0.00000000000000000",
+      "doc_discvalue": "0.0000",
+      "doc_grandtotal": "840000.0000",
+      "cust_no": "-------",
+      "cust_desc": "<--- Initial --->",
+      "flow_state": "<div style='color:red'>New Entry</div>",
+      "doc_vattype": 1,
+      "doc_vat": "0.0000"
+    },
+    {
+      "doc_id": 224,
+      "doc_no": "",
+      "doc_extern": "",
+      "doc_date": "2026-03-29",
+      "doc_deldate": null,
+      "docflow_seq": 0,
+      "cust_id": 1,
+      "doc_remark": "[API-TEST] create 1",
+      "doc_qty": "10.0000",
+      "doc_total": "550000.0000",
+      "doc_discremark": "",
+      "doc_discfactor": "0.00000000000000000",
+      "doc_discvalue": "0.0000",
+      "doc_grandtotal": "550000.0000",
+      "cust_no": "-------",
+      "cust_desc": "<--- Initial --->",
+      "flow_state": "<div style='color:red'>New Entry</div>",
+      "doc_vattype": 1,
+      "doc_vat": "0.0000"
+    }
+  ],
+  "pageSize": 50,
+  "hasMore": false,
+  "nextCursor": null
+}

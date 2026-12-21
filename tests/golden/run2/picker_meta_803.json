@@ -1,0 +1,56 @@
+{
+  "hdrId": 803,
+  "code": "Picker.Inventory.Item.brgJadi",
+  "caption": "Inventory Item",
+  "columns": [
+    {
+      "name": "item_id",
+      "caption": "Item Id",
+      "widget": "text",
+      "type": "integer",
+      "hidden": false
+    },
+    {
+      "name": "item_no",
+      "caption": "Item No",
+      "widget": "text",
+      "type": "text",
+      "hidden": false
+    },
+    {
+      "name": "item_desc",
+      "caption": "Item Desc",
+      "widget": "text",
+      "type": "text",
+      "hidden": false
+    },
+    {
+      "name": "item_unit",
+      "caption": "Item Unit",
+      "widget": "text",
+      "type": "text",
+      "hidden": false
+    },
+    {
+      "name": "item_kemasan",
+      "caption": "Item Kemasan",
+      "widget": "text",
+      "type": "text",
+      "hidden": false
+    },
+    {
+      "name": "class_id",
+      "caption": "Class Id",
+      "widget": "text",
+      "type": "integer",
+      "hidden": false
+    },
+    {
+      "name": "trans_price",
+      "caption": "Trans Price",
+      "widget": "text",
+      "type": "money",
+      "hidden": false
+    }
+  ]
+}

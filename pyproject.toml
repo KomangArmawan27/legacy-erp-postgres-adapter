@@ -1,0 +1,35 @@
+[project]
+name = "erp-api"
+version = "0.2.0"
+description = "Metadata-driven FastAPI ERP backend (PostgreSQL & SQL Server)"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi",
+  "uvicorn[standard]",
+  "sqlalchemy>=2.0",
+  "psycopg[binary]>=3.2",
+  "pydantic>=2",
+  "pydantic-settings",
+  "PyJWT[crypto]",
+  "argon2-cffi",
+  "python-multipart",
+]
+
+[project.optional-dependencies]
+mssql = ["pyodbc"]
+dev = ["pytest", "httpx", "ruff"]
+
+[tool.setuptools]
+packages = ["app"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+minversion = "6.0"
+addopts = "-ra -q"
+testpaths = ["tests"]
+markers = [
+    "integration: marks tests requiring a live database (deselect with '-m \"not integration\"')",
+]

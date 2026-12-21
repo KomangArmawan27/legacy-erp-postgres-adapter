@@ -1,0 +1,1067 @@
+{
+  "count": 118,
+  "items": [
+    {
+      "hdrId": 116,
+      "code": "Browser.Accounting.Beginning",
+      "caption": "Account Beg. Balance",
+      "type": "browser",
+      "module": "Accounting",
+      "group": null,
+      "detailHdrId": 118
+    },
+    {
+      "hdrId": 806,
+      "code": "Browser.Accounting.Budget",
+      "caption": "Budgeting",
+      "type": "browser",
+      "module": "Accounting",
+      "group": null,
+      "detailHdrId": 807
+    },
+    {
+      "hdrId": 2,
+      "code": "Browser.Accounting.COA",
+      "caption": "Chart Of Account",
+      "type": "browser",
+      "module": "Accounting",
+      "group": null,
+      "detailHdrId": 100
+    },
+    {
+      "hdrId": 338,
+      "code": "Browser.Accounting.COGS",
+      "caption": "COGS Calculation",
+      "type": "browser",
+      "module": "Accounting",
+      "group": null,
+      "detailHdrId": 339
+    },
+    {
+      "hdrId": 393,
+      "code": "Browser.Accounting.DNCN",
+      "caption": "Debit/Credit Note",
+      "type": "browser",
+      "module": "Accounting",
+      "group": null,
+      "detailHdrId": 394
+    },
+    {
+      "hdrId": 145,
+      "code": "Browser.Accounting.General",
+      "caption": "General Journal",
+      "type": "browser",
+      "module": "Accounting",
+      "group": null,
+      "detailHdrId": 146
+    },
+    {
+      "hdrId": 823,
+      "code": "Browser.Accounting.GL",
+      "caption": "General Ledger",
+      "type": "browser",
+      "module": "Accounting",
+      "group": null,
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 234,
+      "code": "Browser.Accounting.Journal",
+      "caption": "Journal View",
+      "type": "browser",
+      "module": "Accounting",
+      "group": null,
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 493,
+      "code": "Browser.Accounting.UnfixedJournal",
+      "caption": "Unfixed Journal",
+      "type": "browser",
+      "module": "Accounting",
+      "group": null,
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 448,
+      "code": "Browser.Accounting.VAT",
+      "caption": "VAT Registration",
+      "type": "browser",
+      "module": "Accounting",
+      "group": null,
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 822,
+      "code": "Browser.Accounting.Aging.AP",
+      "caption": "Aging Hutang",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "Aging",
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 819,
+      "code": "Browser.Accounting.Aging.AR",
+      "caption": "Aging Piutang",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "Aging",
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 460,
+      "code": "Browser.Accounting.AP.Summary",
+      "caption": "AP Summary",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "AP",
+      "detailHdrId": 466
+    },
+    {
+      "hdrId": 820,
+      "code": "Browser.Accounting.AP.Rincian",
+      "caption": "Rincian Hutang",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "AP",
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 459,
+      "code": "Browser.Accounting.AR.Aging",
+      "caption": "AR Aging",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "AR",
+      "detailHdrId": 461
+    },
+    {
+      "hdrId": 458,
+      "code": "Browser.Accounting.AR.Summary",
+      "caption": "AR Summary",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "AR",
+      "detailHdrId": 462
+    },
+    {
+      "hdrId": 824,
+      "code": "Browser.Accounting.AR.Rincian",
+      "caption": "Rincian Piutang",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "AR",
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 657,
+      "code": "Browser.Accounting.Asset.Management",
+      "caption": "Asset Reminder.",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "Asset",
+      "detailHdrId": 658
+    },
+    {
+      "hdrId": 549,
+      "code": "Browser.Accounting.BI.Data",
+      "caption": "BI Data",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "BI",
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 542,
+      "code": "Browser.Accounting.BI.Mapping",
+      "caption": "BI Group Mapping",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "BI",
+      "detailHdrId": 543
+    },
+    {
+      "hdrId": 781,
+      "code": "Browser.Accounting.Bon.Sales",
+      "caption": "BS Perjalanan Dinas",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "Bon",
+      "detailHdrId": 782
+    },
+    {
+      "hdrId": 797,
+      "code": "Browser.Accounting.Bon.Selesai",
+      "caption": "Penyelesaian BS",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "Bon",
+      "detailHdrId": 798
+    },
+    {
+      "hdrId": 769,
+      "code": "Browser.Accounting.Budget.Input",
+      "caption": "Input Budgeting",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "Budget",
+      "detailHdrId": 770
+    },
+    {
+      "hdrId": 626,
+      "code": "Browser.Accounting.Cash.Callback",
+      "caption": "Cash API Callback",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "Cash",
+      "detailHdrId": 627
+    },
+    {
+      "hdrId": 636,
+      "code": "Browser.Accounting.Cash.Bank.Flow.PerMonth",
+      "caption": "Cash Bank Flow",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "Cash",
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 205,
+      "code": "Browser.Accounting.Cash.In",
+      "caption": "Cash In",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "Cash",
+      "detailHdrId": 316
+    },
+    {
+      "hdrId": 187,
+      "code": "Browser.Accounting.Cash.Out",
+      "caption": "Cash Out",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "Cash",
+      "detailHdrId": 317
+    },
+    {
+      "hdrId": 678,
+      "code": "Browser.Accounting.Cash.Out.Request",
+      "caption": "Cash Request",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "Cash",
+      "detailHdrId": 679
+    },
+    {
+      "hdrId": 488,
+      "code": "Browser.Accounting.COGS.Monitor",
+      "caption": "Inv. Valuation (COGS)",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "COGS",
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 224,
+      "code": "Browser.Accounting.Currency.Rate",
+      "caption": "Currency Rate",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "Currency",
+      "detailHdrId": 226
+    },
+    {
+      "hdrId": 714,
+      "code": "Browser.Accounting.FA.Class",
+      "caption": "FA Class",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "FA",
+      "detailHdrId": 330
+    },
+    {
+      "hdrId": 802,
+      "code": "Browser.Accounting.FA.Depr.Monthly",
+      "caption": "FA Depr Montly",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "FA",
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 335,
+      "code": "Browser.Accounting.FA.Depr",
+      "caption": "FA Depreciation",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "FA",
+      "detailHdrId": 336
+    },
+    {
+      "hdrId": 149,
+      "code": "Browser.Accounting.FA.Purchase",
+      "caption": "FA Purchasing",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "FA",
+      "detailHdrId": 150
+    },
+    {
+      "hdrId": 715,
+      "code": "Browser.Accounting.FA.Management",
+      "caption": "Fixed Assets Mng.",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "FA",
+      "detailHdrId": 154
+    },
+    {
+      "hdrId": 809,
+      "code": "Browser.Accounting.Financial.CF",
+      "caption": "Cash Flow",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "Financial",
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 805,
+      "code": "Browser.Accounting.Financial.JournalGL",
+      "caption": "Trial Balance",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "Financial",
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 814,
+      "code": "Browser.Accounting.Finansial.BS",
+      "caption": "Balance Sheet",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "Finansial",
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 815,
+      "code": "Browser.Accounting.Finansial.PL",
+      "caption": "Profit Loss",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "Finansial",
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 480,
+      "code": "Browser.Accounting.Inventory.Monitor",
+      "caption": "Item AccInv Monitor",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "Inventory",
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 102,
+      "code": "Browser.Accounting.Subcode.Group",
+      "caption": "GL Subcode Database",
+      "type": "browser",
+      "module": "Accounting",
+      "group": "Subcode",
+      "detailHdrId": 139
+    },
+    {
+      "hdrId": 761,
+      "code": "Browser.Canvas.In",
+      "caption": "Canvas In",
+      "type": "browser",
+      "module": "Canvas",
+      "group": null,
+      "detailHdrId": 762
+    },
+    {
+      "hdrId": 757,
+      "code": "Browser.Canvas.Out",
+      "caption": "Canvas Out",
+      "type": "browser",
+      "module": "Canvas",
+      "group": null,
+      "detailHdrId": 758
+    },
+    {
+      "hdrId": 300,
+      "code": "Browser.Consignee.In",
+      "caption": "Consignee In",
+      "type": "browser",
+      "module": "Consignee",
+      "group": null,
+      "detailHdrId": 304
+    },
+    {
+      "hdrId": 299,
+      "code": "Browser.Consignee.Out",
+      "caption": "Consignee Out",
+      "type": "browser",
+      "module": "Consignee",
+      "group": null,
+      "detailHdrId": 301
+    },
+    {
+      "hdrId": 513,
+      "code": "Browser.EFaktur.Faktur.Penjualan",
+      "caption": "EFaktur Penjualan",
+      "type": "browser",
+      "module": "EFaktur",
+      "group": "Faktur",
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 514,
+      "code": "Browser.EFaktur.Faktur.Pembelian",
+      "caption": "Faktur Pembelian",
+      "type": "browser",
+      "module": "EFaktur",
+      "group": "Faktur",
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 209,
+      "code": "Browser.HR.Employee",
+      "caption": "Employee",
+      "type": "browser",
+      "module": "HR",
+      "group": null,
+      "detailHdrId": 210
+    },
+    {
+      "hdrId": 776,
+      "code": "Browser.HR.Division.Master",
+      "caption": "Division Master",
+      "type": "browser",
+      "module": "HR",
+      "group": "Division",
+      "detailHdrId": 777
+    },
+    {
+      "hdrId": 653,
+      "code": "Browser.HR.Employee.Master",
+      "caption": "Employee Master",
+      "type": "browser",
+      "module": "HR",
+      "group": "Employee",
+      "detailHdrId": 654
+    },
+    {
+      "hdrId": 784,
+      "code": "Browser.HR.Employee.Master.OFA",
+      "caption": "Employee Master",
+      "type": "browser",
+      "module": "HR",
+      "group": "Employee",
+      "detailHdrId": 785
+    },
+    {
+      "hdrId": 774,
+      "code": "Browser.HR.Event.Master",
+      "caption": "Event Master",
+      "type": "browser",
+      "module": "HR",
+      "group": "Event",
+      "detailHdrId": 775
+    },
+    {
+      "hdrId": 788,
+      "code": "Browser.HR.Job.Master",
+      "caption": "Job Master",
+      "type": "browser",
+      "module": "HR",
+      "group": "Job",
+      "detailHdrId": 789
+    },
+    {
+      "hdrId": 790,
+      "code": "Browser.HR.JobLevel.Master",
+      "caption": "Job Level Master",
+      "type": "browser",
+      "module": "HR",
+      "group": "JobLevel",
+      "detailHdrId": 791
+    },
+    {
+      "hdrId": 795,
+      "code": "Browser.HR.Region.Master",
+      "caption": "Region Master",
+      "type": "browser",
+      "module": "HR",
+      "group": "Region",
+      "detailHdrId": 796
+    },
+    {
+      "hdrId": 445,
+      "code": "Browser.Inventory.Journal",
+      "caption": "Inventory Journal",
+      "type": "browser",
+      "module": "Inventory",
+      "group": null,
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 737,
+      "code": "Browser.Inventory.MA",
+      "caption": "Inventory MA",
+      "type": "browser",
+      "module": "Inventory",
+      "group": null,
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 324,
+      "code": "Browser.Inventory.Take",
+      "caption": "Stock Take",
+      "type": "browser",
+      "module": "Inventory",
+      "group": null,
+      "detailHdrId": 325
+    },
+    {
+      "hdrId": 103,
+      "code": "Browser.Inventory.Warehouse",
+      "caption": "Warehouse",
+      "type": "browser",
+      "module": "Inventory",
+      "group": null,
+      "detailHdrId": 353
+    },
+    {
+      "hdrId": 540,
+      "code": "Browser.Inventory.Car.Master",
+      "caption": "Car Database",
+      "type": "browser",
+      "module": "Inventory",
+      "group": "Car",
+      "detailHdrId": 541
+    },
+    {
+      "hdrId": 141,
+      "code": "Browser.Inventory.Item.Database",
+      "caption": "Inventory",
+      "type": "browser",
+      "module": "Inventory",
+      "group": "Item",
+      "detailHdrId": 142
+    },
+    {
+      "hdrId": 602,
+      "code": "Browser.Inventory.Item.Database.Goods",
+      "caption": "Inventory",
+      "type": "browser",
+      "module": "Inventory",
+      "group": "Item",
+      "detailHdrId": 603
+    },
+    {
+      "hdrId": 801,
+      "code": "Browser.Inventory.Item.Database2",
+      "caption": "Inventory",
+      "type": "browser",
+      "module": "Inventory",
+      "group": "Item",
+      "detailHdrId": 142
+    },
+    {
+      "hdrId": 476,
+      "code": "Browser.Inventory.Item.Beginning",
+      "caption": "Item Beginning",
+      "type": "browser",
+      "module": "Inventory",
+      "group": "Item",
+      "detailHdrId": 475
+    },
+    {
+      "hdrId": 499,
+      "code": "Browser.Inventory.Item.Brand",
+      "caption": "Item Brand",
+      "type": "browser",
+      "module": "Inventory",
+      "group": "Item",
+      "detailHdrId": 502
+    },
+    {
+      "hdrId": 503,
+      "code": "Browser.Inventory.Item.Class",
+      "caption": "Item Class",
+      "type": "browser",
+      "module": "Inventory",
+      "group": "Item",
+      "detailHdrId": 504
+    },
+    {
+      "hdrId": 731,
+      "code": "Browser.Inventory.Item.Aging",
+      "caption": "Umur Stock",
+      "type": "browser",
+      "module": "Inventory",
+      "group": "Item",
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 768,
+      "code": "Browser.Inventory.MA.CP",
+      "caption": "Inventory MA CP",
+      "type": "browser",
+      "module": "Inventory",
+      "group": "MA",
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 446,
+      "code": "Browser.Inventory.Stock.Card",
+      "caption": "Stock Card",
+      "type": "browser",
+      "module": "Inventory",
+      "group": "Stock",
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 447,
+      "code": "Browser.Inventory.Stock.Mutation",
+      "caption": "Stock Mutation",
+      "type": "browser",
+      "module": "Inventory",
+      "group": "Stock",
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 816,
+      "code": "Browser.Lap.MutasiStok.Tahunan",
+      "caption": "Mutasi",
+      "type": "browser",
+      "module": "Lap",
+      "group": "MutasiStok",
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 642,
+      "code": "Browser.Latihan.Graylite",
+      "caption": "Graylite Browser",
+      "type": "browser",
+      "module": "Latihan",
+      "group": null,
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 55,
+      "code": "Browser.Preset.Inventory.Item.Group",
+      "caption": "Inventory Item Group",
+      "type": "browser",
+      "module": "Preset",
+      "group": "Inventory",
+      "detailHdrId": 57
+    },
+    {
+      "hdrId": 110,
+      "code": "Browser.Preset.Purchase.Item.Group",
+      "caption": "Purchase Item Group",
+      "type": "browser",
+      "module": "Preset",
+      "group": "Purchase",
+      "detailHdrId": 107
+    },
+    {
+      "hdrId": 171,
+      "code": "Browser.Preset.Sales.Item.Group",
+      "caption": "Sales Item Group",
+      "type": "browser",
+      "module": "Preset",
+      "group": "Sales",
+      "detailHdrId": 108
+    },
+    {
+      "hdrId": 246,
+      "code": "Browser.Production.Finish",
+      "caption": "Packing Result",
+      "type": "browser",
+      "module": "Production",
+      "group": null,
+      "detailHdrId": 262
+    },
+    {
+      "hdrId": 252,
+      "code": "Browser.Production.Usage",
+      "caption": "Stock Usage",
+      "type": "browser",
+      "module": "Production",
+      "group": null,
+      "detailHdrId": 250
+    },
+    {
+      "hdrId": 261,
+      "code": "Browser.Production.WIP",
+      "caption": "WIP Production Result",
+      "type": "browser",
+      "module": "Production",
+      "group": null,
+      "detailHdrId": 247
+    },
+    {
+      "hdrId": 604,
+      "code": "Browser.Production.Finish.Good.Header",
+      "caption": "Finish Good",
+      "type": "browser",
+      "module": "Production",
+      "group": "Finish",
+      "detailHdrId": 608
+    },
+    {
+      "hdrId": 387,
+      "code": "Browser.Production.Project.Database",
+      "caption": "Project Database",
+      "type": "browser",
+      "module": "Production",
+      "group": "Project",
+      "detailHdrId": 388
+    },
+    {
+      "hdrId": 254,
+      "code": "Browser.Production.Usage.Tooling",
+      "caption": "Tooling Usage",
+      "type": "browser",
+      "module": "Production",
+      "group": "Usage",
+      "detailHdrId": 259
+    },
+    {
+      "hdrId": 611,
+      "code": "Browser.Production.Work.Order",
+      "caption": "Work Order",
+      "type": "browser",
+      "module": "Production",
+      "group": "Work",
+      "detailHdrId": 612
+    },
+    {
+      "hdrId": 726,
+      "code": "Browser.Purchase.Inspection",
+      "caption": "Purchase Inspection",
+      "type": "browser",
+      "module": "Purchase",
+      "group": null,
+      "detailHdrId": 717
+    },
+    {
+      "hdrId": 167,
+      "code": "Browser.Purchase.Invoice",
+      "caption": "Purchase Invoice",
+      "type": "browser",
+      "module": "Purchase",
+      "group": null,
+      "detailHdrId": 168
+    },
+    {
+      "hdrId": 156,
+      "code": "Browser.Purchase.Order",
+      "caption": "Purchase Order",
+      "type": "browser",
+      "module": "Purchase",
+      "group": null,
+      "detailHdrId": 157
+    },
+    {
+      "hdrId": 727,
+      "code": "Browser.Purchase.Receiving",
+      "caption": "Purchase Receiving",
+      "type": "browser",
+      "module": "Purchase",
+      "group": null,
+      "detailHdrId": 716
+    },
+    {
+      "hdrId": 164,
+      "code": "Browser.Purchase.Request",
+      "caption": "Purchase Request",
+      "type": "browser",
+      "module": "Purchase",
+      "group": null,
+      "detailHdrId": 165
+    },
+    {
+      "hdrId": 270,
+      "code": "Browser.Purchase.Return",
+      "caption": "Purchase Return",
+      "type": "browser",
+      "module": "Purchase",
+      "group": null,
+      "detailHdrId": 271
+    },
+    {
+      "hdrId": 821,
+      "code": "Browser.Purchase.Invoice.IPO",
+      "caption": "Purchase Invoice",
+      "type": "browser",
+      "module": "Purchase",
+      "group": "Invoice",
+      "detailHdrId": 168
+    },
+    {
+      "hdrId": 178,
+      "code": "Browser.Purchase.Item.Database",
+      "caption": "Purchase Item",
+      "type": "browser",
+      "module": "Purchase",
+      "group": "Item",
+      "detailHdrId": 179
+    },
+    {
+      "hdrId": 233,
+      "code": "Browser.Purchase.Item.Database.Non.Stock",
+      "caption": "Purchase Item",
+      "type": "browser",
+      "module": "Purchase",
+      "group": "Item",
+      "detailHdrId": 232
+    },
+    {
+      "hdrId": 13,
+      "code": "Browser.Purchase.Supplier.Database",
+      "caption": "Supplier",
+      "type": "browser",
+      "module": "Purchase",
+      "group": "Supplier",
+      "detailHdrId": 28
+    },
+    {
+      "hdrId": 740,
+      "code": "Browser.Report.Accounting.Cash.Balance",
+      "caption": "Cash Balance",
+      "type": "browser",
+      "module": "Report",
+      "group": "Accounting",
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 736,
+      "code": "Browser.Report.Inventory.Aging",
+      "caption": "Inventory Aging",
+      "type": "browser",
+      "module": "Report",
+      "group": "Inventory",
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 739,
+      "code": "Browser.Report.Part.Moving.Class",
+      "caption": "Inventory Aging Per Class",
+      "type": "browser",
+      "module": "Report",
+      "group": "Part",
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 738,
+      "code": "Browser.Report.Part.Moving",
+      "caption": "Inventory Aging Per Item",
+      "type": "browser",
+      "module": "Report",
+      "group": "Part",
+      "detailHdrId": null
+    },
+    {
+      "hdrId": 826,
+      "code": "Browser.Sales.PL",
+      "caption": "Packing List",
+      "type": "browser",
+      "module": "Sales",
+      "group": null,
+      "detailHdrId": 827
+    },
+    {
+      "hdrId": 276,
+      "code": "Browser.Sales.Delivery",
+      "caption": "Sales Delivery",
+      "type": "browser",
+      "module": "Sales",
+      "group": null,
+      "detailHdrId": 275
+    },
+    {
+      "hdrId": 236,
+      "code": "Browser.Sales.Invoice",
+      "caption": "Sales Invoice",
+      "type": "browser",
+      "module": "Sales",
+      "group": null,
+      "detailHdrId": 237
+    },
+    {
+      "hdrId": 753,
+      "code": "Browser.Sales.Force",
+      "caption": "Sales Invoice",
+      "type": "browser",
+      "module": "Sales",
+      "group": null,
+      "detailHdrId": 756
+    },
+    {
+      "hdrId": 128,
+      "code": "Browser.Sales.Order",
+      "caption": "Sales Order",
+      "type": "browser",
+      "module": "Sales",
+      "group": null,
+      "detailHdrId": 129
+    },
+    {
+      "hdrId": 638,
+      "code": "Browser.Sales.Order1",
+      "caption": "Sales Order",
+      "type": "browser",
+      "module": "Sales",
+      "group": null,
+      "detailHdrId": 129
+    },
+    {
+      "hdrId": 743,
+      "code": "Browser.Sales.Proposal",
+      "caption": "Sales Proposal",
+      "type": "browser",
+      "module": "Sales",
+      "group": null,
+      "detailHdrId": 742
+    },
+    {
+      "hdrId": 293,
+      "code": "Browser.Sales.Return",
+      "caption": "Sales Return",
+      "type": "browser",
+      "module": "Sales",
+      "group": null,
+      "detailHdrId": 294
+    },
+    {
+      "hdrId": 97,
+      "code": "Browser.Sales.Customer.Database",
+      "caption": "Customer Database",
+      "type": "browser",
+      "module": "Sales",
+      "group": "Customer",
+      "detailHdrId": 99
+    },
+    {
+      "hdrId": 172,
+      "code": "Browser.Sales.Item.Master",
+      "caption": "Sales Item Database",
+      "type": "browser",
+      "module": "Sales",
+      "group": "Item",
+      "detailHdrId": 173
+    },
+    {
+      "hdrId": 260,
+      "code": "Browser.Sales.Item.Master.Complete",
+      "caption": "Sales Item Database",
+      "type": "browser",
+      "module": "Sales",
+      "group": "Item",
+      "detailHdrId": 173
+    },
+    {
+      "hdrId": 306,
+      "code": "Browser.Sales.Marketing.Database",
+      "caption": "Sales Person",
+      "type": "browser",
+      "module": "Sales",
+      "group": "Marketing",
+      "detailHdrId": 307
+    },
+    {
+      "hdrId": 536,
+      "code": "Browser.Sales.Order.Depo",
+      "caption": "Sales Order",
+      "type": "browser",
+      "module": "Sales",
+      "group": "Order",
+      "detailHdrId": 129
+    },
+    {
+      "hdrId": 666,
+      "code": "Browser.Sales.Order.Mobile",
+      "caption": "Sales Order",
+      "type": "browser",
+      "module": "Sales",
+      "group": "Order",
+      "detailHdrId": 667
+    },
+    {
+      "hdrId": 830,
+      "code": "Browser.Sales.Order.Marketplace",
+      "caption": "Sales Order",
+      "type": "browser",
+      "module": "Sales",
+      "group": "Order",
+      "detailHdrId": 833
+    },
+    {
+      "hdrId": 831,
+      "code": "Browser.Sales.Order.Eceran",
+      "caption": "Sales Order",
+      "type": "browser",
+      "module": "Sales",
+      "group": "Order",
+      "detailHdrId": 832
+    },
+    {
+      "hdrId": 432,
+      "code": "Browser.System.Schedule",
+      "caption": "Job Scheduler",
+      "type": "browser",
+      "module": "System",
+      "group": null,
+      "detailHdrId": 433
+    },
+    {
+      "hdrId": 629,
+      "code": "Browser.System.Mobile",
+      "caption": "Menu Mobile Configuration",
+      "type": "browser",
+      "module": "System",
+      "group": null,
+      "detailHdrId": 630
+    },
+    {
+      "hdrId": 511,
+      "code": "Browser.System.Closed.Period",
+      "caption": "Closed Period Management",
+      "type": "browser",
+      "module": "System",
+      "group": "Closed",
+      "detailHdrId": 512
+    },
+    {
+      "hdrId": 111,
+      "code": "Browser.System.Flow.Document",
+      "caption": "Document Management",
+      "type": "browser",
+      "module": "System",
+      "group": "Flow",
+      "detailHdrId": 203
+    },
+    {
+      "hdrId": 216,
+      "code": "Browser.User.Database",
+      "caption": "User Database",
+      "type": "browser",
+      "module": "User",
+      "group": null,
+      "detailHdrId": 219
+    },
+    {
+      "hdrId": 377,
+      "code": "Browser.Warehouse.Mutation",
+      "caption": "Warehouse Mutation",
+      "type": "browser",
+      "module": "Warehouse",
+      "group": null,
+      "detailHdrId": 378
+    }
+  ]
+}

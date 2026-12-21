@@ -1,0 +1,167 @@
+{
+  "hdrId": 132,
+  "code": "Grid.Sales.Order.Detail",
+  "caption": "",
+  "rowKey": "trans_id",
+  "parentField": "doc_id",
+  "rowNumberField": "trans_idx",
+  "canAddRemove": true,
+  "saveWithForm": true,
+  "columns": [
+    {
+      "name": "trans_id",
+      "caption": "Trans Id",
+      "widget": "integer",
+      "type": "integer",
+      "hidden": true,
+      "readonly": false,
+      "update": true,
+      "scale": 0,
+      "width": 100
+    },
+    {
+      "name": "doc_id",
+      "caption": "Doc Id",
+      "widget": "integer",
+      "type": "integer",
+      "hidden": true,
+      "readonly": false,
+      "update": true,
+      "scale": 0,
+      "width": 100
+    },
+    {
+      "name": "item_id",
+      "caption": "Item Id",
+      "widget": "integer",
+      "type": "integer",
+      "hidden": true,
+      "readonly": false,
+      "update": true,
+      "scale": 0,
+      "width": 100
+    },
+    {
+      "name": "trans_idx",
+      "caption": "No",
+      "widget": "integer",
+      "type": "integer",
+      "hidden": false,
+      "readonly": true,
+      "update": true,
+      "scale": 0,
+      "width": 100
+    },
+    {
+      "name": "item_no",
+      "caption": "Code",
+      "widget": "picker",
+      "type": "text",
+      "hidden": false,
+      "readonly": false,
+      "update": false,
+      "scale": 0,
+      "width": 100,
+      "pickerCode": "Picker.Inventory.Item.brgJadi",
+      "pickerHdrId": 803
+    },
+    {
+      "name": "item_desc",
+      "caption": "Item Name",
+      "widget": "text",
+      "type": "text",
+      "hidden": false,
+      "readonly": true,
+      "update": false,
+      "scale": 0,
+      "width": 100
+    },
+    {
+      "name": "trans_qty",
+      "caption": "Qty",
+      "widget": "number",
+      "type": "number",
+      "hidden": false,
+      "readonly": false,
+      "update": true,
+      "scale": 2,
+      "width": 100
+    },
+    {
+      "name": "item_unit",
+      "caption": "Unit",
+      "widget": "text",
+      "type": "text",
+      "hidden": false,
+      "readonly": true,
+      "update": false,
+      "scale": 0,
+      "width": 100
+    },
+    {
+      "name": "trans_price",
+      "caption": "Harga",
+      "widget": "number",
+      "type": "number",
+      "hidden": false,
+      "readonly": false,
+      "update": true,
+      "scale": 0,
+      "width": 100
+    },
+    {
+      "name": "trans_discvalue",
+      "caption": "Diskon(Rp)",
+      "widget": "number",
+      "type": "number",
+      "hidden": false,
+      "readonly": false,
+      "update": true,
+      "scale": 0,
+      "width": 100
+    },
+    {
+      "name": "trans_total",
+      "caption": "Total",
+      "widget": "formula",
+      "type": "money",
+      "hidden": false,
+      "readonly": true,
+      "update": false,
+      "scale": 0,
+      "width": 100,
+      "expression": "(trans_qty*trans_price)-trans_discvalue"
+    },
+    {
+      "name": "trans_remark",
+      "caption": "Remark",
+      "widget": "text",
+      "type": "text",
+      "hidden": false,
+      "readonly": false,
+      "update": true,
+      "scale": 0,
+      "width": 100
+    }
+  ],
+  "variables": [
+    {
+      "name": "docTotal",
+      "aggregate": "sum",
+      "column": "trans_total"
+    },
+    {
+      "name": "docQty",
+      "aggregate": "sum",
+      "column": "trans_qty"
+    },
+    {
+      "name": "WareID",
+      "kind": "passed"
+    },
+    {
+      "name": "ProposalID",
+      "kind": "passed"
+    }
+  ]
+}

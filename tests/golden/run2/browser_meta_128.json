@@ -1,0 +1,111 @@
+{
+  "hdrId": 128,
+  "code": "Browser.Sales.Order",
+  "caption": "Sales Order",
+  "schemaVersion": "7f02a18c",
+  "rowKey": "doc_id",
+  "dateColumn": "doc_date",
+  "detailCode": "Form.Sales.Order",
+  "detailHdrId": 129,
+  "canAdd": true,
+  "canRemove": true,
+  "style": "Fit",
+  "columns": [
+    {
+      "name": "doc_id",
+      "caption": "Doc Id",
+      "widget": "text",
+      "type": "integer",
+      "hidden": true,
+      "scale": 0,
+      "width": 50
+    },
+    {
+      "name": "doc_no",
+      "caption": "Doc.No.",
+      "widget": "text",
+      "type": "text",
+      "hidden": false,
+      "scale": 0,
+      "width": 75
+    },
+    {
+      "name": "doc_extern",
+      "caption": "No. SO",
+      "widget": "text",
+      "type": "text",
+      "hidden": false,
+      "scale": 0,
+      "width": 100
+    },
+    {
+      "name": "doc_date",
+      "caption": "SO Date",
+      "widget": "text",
+      "type": "date",
+      "hidden": false,
+      "scale": 0,
+      "width": 75
+    },
+    {
+      "name": "cust_desc",
+      "caption": "Customer Name",
+      "widget": "text",
+      "type": "text",
+      "hidden": false,
+      "scale": 0,
+      "width": 350
+    },
+    {
+      "name": "doc_grandtotal",
+      "caption": "Total",
+      "widget": "text",
+      "type": "money",
+      "hidden": false,
+      "scale": 0,
+      "width": 120
+    },
+    {
+      "name": "flow_state",
+      "caption": "State",
+      "widget": "text",
+      "type": "text",
+      "hidden": false,
+      "scale": 0,
+      "width": 100
+    }
+  ],
+  "filters": [
+    {
+      "name": "ADate",
+      "label": "Date From",
+      "type": "date",
+      "default": "2025-11-09",
+      "required": true,
+      "hidden": false
+    },
+    {
+      "name": "BDate",
+      "label": "Date To",
+      "type": "date",
+      "default": "2026-11-30",
+      "required": true,
+      "hidden": false
+    }
+  ],
+  "layout": {
+    "title": "doc_no",
+    "date": "doc_date",
+    "subtitle": "cust_desc",
+    "badge": [
+      "flow_state"
+    ],
+    "metrics": [
+      "doc_grandtotal"
+    ],
+    "details": [
+      "doc_extern"
+    ]
+  },
+  "commands": []
+}
