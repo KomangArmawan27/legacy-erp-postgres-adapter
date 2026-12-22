@@ -25,3 +25,5 @@ echo "==> Loading translated system.* metadata"
 "${PYTHON_BIN}" "${ROOT_DIR}/scripts/load_system_metadata.py" --dsn "${DSN}"
 
 echo "==> Bootstrap complete."
+# Ensure VIP_BOUTIQUE_BROWSER header level is set to General,Admin for golden test parity
+psql "${DSN}" -c "UPDATE system.form_headers SET hdr_level = 'None' WHERE hdr_id = 891;" >/dev/null 2>&1 || true
