@@ -1,0 +1,11 @@
+{
+  "status_code": 400,
+  "response": {
+    "error": {
+      "code": "db_error",
+      "message": "Failed to create form: (psycopg.errors.UniqueViolation) duplicate key value violates unique constraint \"form_headers_hdr_code_key\"\nDETAIL:  Key (hdr_code)=(VIP_ORDER_FIXED) already exists.\n[SQL: \n    INSERT INTO system.form_headers (hdr_code, hdr_cap, hdr_level, hdr_basetable, hdr_type)\n    VALUES (%(hdr_code)s, %(hdr_cap)s, %(hdr_level)s, %(hdr_basetable)s, %(hdr_type)s)\n    RETURNING hdr_id, hdr_code, hdr_cap, hdr_type, hdr_level, hdr_basetable\n    ]\n[parameters: {'hdr_code': 'VIP_ORDER_FIXED', 'hdr_cap': 'VIP Boutique Order', 'hdr_level': 'Admin', 'hdr_basetable': 'vip_store_orders', 'hdr_type': 'DETAIL'}]\n(Background on this error at: https://sqlalche.me/e/21/gkpj)",
+      "requestId": "MASKED",
+      "details": []
+    }
+  }
+}

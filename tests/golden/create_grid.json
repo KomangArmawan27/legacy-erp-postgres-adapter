@@ -1,0 +1,10 @@
+{
+  "status_code": 201,
+  "response": {
+    "col_id": "MASKED",
+    "hdr_id": "MASKED",
+    "col_order": 99,
+    "col_name": "sku",
+    "col_cap": "Restricted SKU"
+  }
+}

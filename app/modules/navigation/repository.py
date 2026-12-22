@@ -45,4 +45,98 @@ class NavigationRepository:
                     message="Failed to read control objects table",
                 )
 
-        return _control_objects_cache.get_or_load(f"{dialect.name}:all", _load)
+        return _control_objects_cache.get_or_load("default", _load)
+
+    def update_control_object(self, db: Session, object_id: int, data: dict[str, Any]) -> dict[str, Any]:
+        dialect = get_dialect()
+        table = dialect.system_table("control_objects")
+        
+        # Build update query dynamically
+        fields = []
+        values = {"obj_id": object_id}
+        for k, v in data.items():
+            if v is not None:
+                fields.append(f"{k} = :{k}")
+                values[k] = v
+        if not fields:
+            return self.get_control_object(db, object_id)
+            
+        sql = f"""
+        UPDATE {table}
+        SET {', '.join(fields)}
+        WHERE object_id = :obj_id
+        RETURNING object_id, object_parent, object_caption, object_command,
+                  object_display, object_visible, object_strid, object_icon, object_shortcut
+        """
+        try:
+            res = db.execute(text(sql), values).mappings().first()
+            db.commit()
+            clear_navigation_cache()
+            if not res:
+                raise AppError(status_code=404, code="not_found", message=f"Control object id={object_id} not found")
+            return dict(res)
+        except AppError:
+            db.rollback()
+            raise
+        except Exception as exc:
+            db.rollback()
+            logger.error(f"Failed to update control object: {exc}")
+            raise AppError(status_code=500, code="db_error", message="Failed to update control object")
+
+    def create_control_object(self, db: Session, data: dict[str, Any]) -> dict[str, Any]:
+        dialect = get_dialect()
+        table = dialect.system_table("control_objects")
+        
+        columns = list(data.keys())
+        placeholders = [f":{k}" for k in columns]
+        
+        sql = f"""
+        INSERT INTO {table} ({', '.join(columns)})
+        VALUES ({', '.join(placeholders)})
+        RETURNING object_id, object_parent, object_caption, object_command,
+                  object_display, object_visible, object_strid, object_icon, object_shortcut
+        """
+        try:
+            res = db.execute(text(sql), data).mappings().first()
+            db.commit()
+            clear_navigation_cache()
+            if not res:
+                raise AppError(status_code=500, code="db_error", message="Failed to create control object")
+            return dict(res)
+        except Exception as exc:
+            db.rollback()
+            logger.error(f"Failed to create control object: {exc}")
+            raise AppError(status_code=500, code="db_error", message="Failed to create control object")
+
+    def delete_control_object(self, db: Session, object_id: int) -> bool:
+        dialect = get_dialect()
+        table = dialect.system_table("control_objects")
+        sql = f"DELETE FROM {table} WHERE object_id = :obj_id RETURNING object_id"
+        try:
+            res = db.execute(text(sql), {"obj_id": object_id}).mappings().first()
+            db.commit()
+            clear_navigation_cache()
+            if not res:
+                raise AppError(status_code=404, code="not_found", message=f"Control object id={object_id} not found")
+            return True
+        except AppError:
+            db.rollback()
+            raise
+        except Exception as exc:
+            db.rollback()
+            logger.error(f"Failed to delete control object: {exc}")
+            raise AppError(status_code=500, code="db_error", message="Failed to delete control object")
+
+    def get_control_object(self, db: Session, object_id: int) -> dict[str, Any]:
+        dialect = get_dialect()
+        table = dialect.system_table("control_objects")
+        sql = f"""
+        SELECT object_id, object_parent, object_caption, object_command,
+               object_display, object_visible, object_strid, object_icon, object_shortcut
+        FROM {table}
+        WHERE object_id = :obj_id
+        """
+        res = db.execute(text(sql), {"obj_id": object_id}).mappings().first()
+        if not res:
+            raise AppError(status_code=404, code="not_found", message=f"Control object id={object_id} not found")
+        return dict(res)

@@ -1,0 +1,11 @@
+{
+  "status_code": 400,
+  "response": {
+    "error": {
+      "code": "db_error",
+      "message": "Failed to create browser: (psycopg.errors.NotNullViolation) null value in column \"hdr_code\" of relation \"form_headers\" violates not-null constraint\nDETAIL:  Failing row contains (885, null, Invalid Browser, BROWSER, None, null, null, null, null, t, f, null, ).\n[SQL: \n    INSERT INTO system.form_headers (hdr_code, hdr_cap, hdr_type)\n    VALUES (%(hdr_code)s, %(hdr_cap)s, %(hdr_type)s)\n    RETURNING hdr_id, hdr_code, hdr_cap, hdr_type, hdr_level, hdr_basetable, hdr_expr\n    ]\n[parameters: {'hdr_code': None, 'hdr_cap': 'Invalid Browser', 'hdr_type': 'BROWSER'}]\n(Background on this error at: https://sqlalche.me/e/21/gkpj)",
+      "requestId": "MASKED",
+      "details": []
+    }
+  }
+}

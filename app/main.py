@@ -20,6 +20,7 @@ from app.modules import (
     meta,
     navigation,
     picker,
+    system,
 )
 
 logger = logging.getLogger("erp-api")
@@ -64,3 +65,4 @@ app.include_router(picker.router, prefix="/v1")
 app.include_router(command.router, prefix="/v1")
 app.include_router(flow.router, prefix="/v1")
 app.include_router(admin.router, prefix="/v1")
+app.include_router(system.router, prefix="/v1")
