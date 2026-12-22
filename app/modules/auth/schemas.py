@@ -6,6 +6,13 @@ class LoginRequest(BaseModel):
     login: str
     password: str
 
+class ChangePasswordRequest(BaseModel):
+    currentPassword: str
+    newPassword: str
+
+class ResetPasswordRequest(BaseModel):
+    userId: int
+
 class RefreshRequest(BaseModel):
     refreshToken: str
 

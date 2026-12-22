@@ -11,6 +11,7 @@ from app.core.errors import AppError
 from app.core.security import (
     create_access_token,
     create_refresh_token,
+    hash_password,
     verify_password,
     verify_token,
 )
@@ -120,3 +121,30 @@ class AuthService:
         if sid:
             revoked_sessions.revoke(sid, ttl_seconds=settings.JWT_REFRESH_TTL_DAYS * 86400)
         return {"ok": True}
+
+    def change_password(self, db: Session, user_id: int, req: Any) -> dict[str, Any]:
+        user = repo.get_user_by_id(db, user_id)
+        if not user or not user.get("is_active", True):
+            raise AppError(status_code=401, code="unauthorized", message="User not found or inactive")
+
+        stored_pw = user.get("user_password")
+        if not verify_password(req.currentPassword, stored_pw):
+            raise AppError(status_code=400, code="bad_request", message="Current password is incorrect")
+
+        new_hash = hash_password(req.newPassword)
+        repo.update_password(db, user_id, new_hash)
+        return {"success": True, "message": "Password changed successfully"}
+
+    def reset_password(self, db: Session, target_user_id: int) -> dict[str, Any]:
+        target_user = repo.get_user_by_id(db, target_user_id)
+        if not target_user:
+            raise AppError(status_code=404, code="not_found", message="Target user not found")
+
+        login = target_user.get("user_login")
+        if not login:
+            raise AppError(status_code=400, code="bad_request", message="Target user has no login name")
+
+        default_plain = f"{login}123"
+        new_hash = hash_password(default_plain)
+        repo.update_password(db, target_user_id, new_hash)
+        return {"success": True, "message": f"Password reset to '{default_plain}' successfully", "defaultPassword": default_plain}

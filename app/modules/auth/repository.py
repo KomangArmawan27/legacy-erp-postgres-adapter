@@ -27,3 +27,10 @@ class AuthRepository:
         sql = f"UPDATE {table} SET user_lastlogin = {dialect.now_expr()} WHERE user_id = :user_id"
         db.execute(text(sql), {"user_id": user_id})
         db.commit()
+
+    def update_password(self, db: Session, user_id: int, new_password_hash: str):
+        dialect = get_dialect()
+        table = dialect.system_table("user_management")
+        sql = f"UPDATE {table} SET user_password = :password WHERE user_id = :user_id"
+        db.execute(text(sql), {"password": new_password_hash, "user_id": user_id})
+        db.commit()

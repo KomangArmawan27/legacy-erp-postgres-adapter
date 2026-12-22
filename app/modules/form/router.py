@@ -277,6 +277,12 @@ def create_form_record(
         if not base_table:
             raise AppError(status_code=400, code="bad_request", message="Base table not found for form")
 
+        if base_table and ("user_management" in base_table.lower() or "user.management" in base_table.lower()) and "user_password" not in header_data:
+            header_data["user_password"] = ""
+            if "user_password" not in [d.get("col_name", "").lower() for d in meta_service.repo.get_form_details(db, hdrId)]:
+                # If form details don't list user_password, add it to columns so INSERT includes it
+                pass
+
         cols = list(header_data.keys())
         if not cols:
             raise AppError(status_code=422, code="validation_failed", message="Empty header payload")
