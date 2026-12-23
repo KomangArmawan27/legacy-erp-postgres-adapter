@@ -22,6 +22,84 @@ def verify_module_admin(user: dict = Depends(get_current_user)):
 
 
 # --- Browsers ---
+@router.get("/browsers/{hdr_id}/meta")
+def get_browser_meta_admin(hdr_id: int, db: Session = Depends(get_db), user: dict = Depends(verify_module_admin)):
+    from app.modules.meta.service import MetaService
+    service = MetaService()
+    user_roles = user.get("roles", ["Admin"])
+    return service.get_browser_meta(db, hdr_id, user_roles, user=user)
+
+
+@router.put("/browsers/{hdr_id}/meta")
+def update_browser_meta_admin(hdr_id: int, payload: dict[str, Any], db: Session = Depends(get_db), user: dict = Depends(verify_module_admin)):
+    dialect = get_dialect()
+    browsers_table = dialect.system_table("form_browsers")
+    variables_table = dialect.system_table("form_variables")
+    commands_table = dialect.system_table("form_commands")
+    headers_table = dialect.system_table("form_headers")
+
+    try:
+        # Update header flags if provided (e.g. canAdd, canRemove, style, etc.)
+        header_updates = {}
+        for h_key in ("hdr_cap", "hdr_level", "hdr_expr", "hdr_basetable", "style", "can_add", "can_remove"):
+            if h_key in payload:
+                header_updates[h_key] = payload[h_key]
+        if header_updates:
+            set_clauses = [f"{k} = :{k}" for k in header_updates.keys()]
+            header_values = {**header_updates, "hdr_id": hdr_id}
+            db.execute(text(f"UPDATE {headers_table} SET {', '.join(set_clauses)} WHERE hdr_id = :hdr_id"), header_values)
+
+        # Replace or update columns if provided
+        if "columns" in payload and isinstance(payload["columns"], list):
+            db.execute(text(f"DELETE FROM {browsers_table} WHERE hdr_id = :hdr_id"), {"hdr_id": hdr_id})
+            for idx, col in enumerate(payload["columns"]):
+                col_data = {
+                    "hdr_id": hdr_id,
+                    "col_order": col.get("order", idx + 1),
+                    "col_name": col.get("name"),
+                    "col_cap": col.get("caption"),
+                    "col_type": col.get("type"),
+                    "col_uitype": col.get("widget") or col.get("uitype"),
+                    "col_scale": col.get("scale", 0),
+                    "col_width": col.get("width", 100),
+                    "col_hide": col.get("hidden", False),
+                    "col_key": col.get("key", 0),
+                }
+                c_keys = [k for k, v in col_data.items() if v is not None]
+                c_placeholders = [f":{k}" for k in c_keys]
+                db.execute(text(f"INSERT INTO {browsers_table} ({', '.join(c_keys)}) VALUES ({', '.join(c_placeholders)})"), col_data)
+
+        # Replace or update filters/variables if provided
+        if "filters" in payload and isinstance(payload["filters"], list):
+            db.execute(text(f"DELETE FROM {variables_table} WHERE hdr_id = :hdr_id"), {"hdr_id": hdr_id})
+            for idx, fld in enumerate(payload["filters"]):
+                var_data = {
+                    "hdr_id": hdr_id,
+                    "var_order": fld.get("order", idx + 1),
+                    "var_name": fld.get("name"),
+                    "var_cap": fld.get("caption"),
+                    "var_uitype": fld.get("widget") or fld.get("uitype"),
+                    "var_datatype": fld.get("type"),
+                    "var_aggr": fld.get("default") or fld.get("aggr"),
+                }
+                v_keys = [k for k, v in var_data.items() if v is not None]
+                v_placeholders = [f":{k}" for k in v_keys]
+                db.execute(text(f"INSERT INTO {variables_table} ({', '.join(v_keys)}) VALUES ({', '.join(v_placeholders)})"), var_data)
+
+        db.commit()
+        clear_meta_cache()
+
+        from app.modules.meta.service import MetaService
+        service = MetaService()
+        return service.get_browser_meta(db, hdr_id, user.get("roles", ["Admin"]), user=user)
+    except AppError:
+        db.rollback()
+        raise
+    except Exception as exc:
+        db.rollback()
+        raise AppError(status_code=400, code="db_error", message=f"Failed to update browser meta: {exc}")
+
+
 @router.get("/browsers")
 def list_browsers(db: Session = Depends(get_db), user: dict = Depends(verify_module_admin)):
     dialect = get_dialect()
