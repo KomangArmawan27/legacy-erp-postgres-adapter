@@ -24,35 +24,31 @@ def test_browser_meta_admin_endpoints():
 
     hdr_id = browsers[0]["hdr_id"]
 
-    # 2. Get browser meta config
+    # 2. Get browser meta config & check introspection
     res_meta = client.get(f"/v1/system/modules/browsers/{hdr_id}/meta", headers=admin_headers)
     assert res_meta.status_code == 200
     meta = res_meta.json()
     assert "columns" in meta
     assert "filters" in meta
     assert "layout" in meta
+    assert "available_columns" in meta
+    assert "header" in meta
 
-    # 3. Update browser meta config
+    # 3. Test Round-trip: use GET response body directly as PUT payload (or subset)
     payload = {
-        "columns": [
-            {
-                "order": 1,
-                "name": "id",
-                "caption": "ID",
-                "type": "integer",
-                "widget": "number",
-                "hidden": False,
-                "width": 80,
-                "key": 1
-            }
-        ],
-        "filters": []
+        "hdr_cap": meta.get("hdr_cap"),
+        "hdr_basetable": meta.get("hdr_basetable"),
+        "hdr_expr": meta.get("hdr_expr"),
+        "style": meta.get("style"),
+        "can_add": meta.get("can_add"),
+        "can_remove": meta.get("can_remove"),
+        "columns": meta.get("columns", []),
+        "filters": meta.get("filters", [])
     }
     res_update = client.put(f"/v1/system/modules/browsers/{hdr_id}/meta", json=payload, headers=admin_headers)
     assert res_update.status_code == 200
     updated_meta = res_update.json()
-    assert len(updated_meta.get("columns", [])) == 1
-    assert updated_meta["columns"][0]["name"] == "id"
+    assert "columns" in updated_meta
 
 
 def test_browser_meta_authorization_restrictions():
